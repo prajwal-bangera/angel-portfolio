@@ -198,11 +198,10 @@ main {
     position: fixed;
     top: 45%;
     left: 0;
-    width: 100vw;
+    width: 100%;
     transform: translateY(-50%);
     display: flex;
     justify-content: space-between;
-    padding: 0 1vw;
     font-size: 26vw; /* Massive size */
     font-weight: 900;
     color: rgba(255, 255, 255, 0.015); /* Very low opacity */
@@ -315,6 +314,15 @@ main {
     text-decoration: none;
     transition: all 0.3s ease;
     font-size: 1rem;
+}
+
+.btn-mini {
+    padding: 0.6rem 1.2rem !important;
+    font-size: 0.9rem !important;
+    border-radius: 30px !important;
+    width: auto !important;
+    flex: 0 0 auto !important;
+    align-self: flex-start !important;
 }
 
 .btn-primary {
@@ -577,8 +585,9 @@ main {
 
 @media (max-width: 480px) {
     .name { font-size: 2.5rem; }
-    .actions { flex-direction: column; width: 100%; }
-    .btn { width: 100%; }
+    .bio { font-size: 1rem; line-height: 1.5; margin-bottom: 1.5rem; min-height: auto; }
+    .actions { flex-direction: row; width: 100%; align-items: center; justify-content: center; flex-wrap: wrap; }
+    .btn { width: auto; }
     .ring-1 { width: 280px; height: 280px; }
     .ring-2 { width: 380px; height: 380px; }
     .portrait { width: 200px; height: 200px; }
@@ -1397,7 +1406,6 @@ main {
     width: 100%;
     position: relative;
     z-index: 2;
-    margin-top: 5rem;
     background: #000000; /* tech black theme */
     overflow: hidden;
     border-top: 1px solid rgba(0, 255, 255, 0.1);
@@ -1566,6 +1574,22 @@ main {
 @media (max-width: 768px) {
     .experience-section {
         padding: 5rem 5%;
+    }
+    
+    .about-content.grid-layout {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .about-right {
+        order: -1;
+        margin-top: 0;
+        justify-content: center;
+    }
+    
+    .about-left {
+        order: 1;
+        text-align: center;
     }
     
     .projects-grid {
