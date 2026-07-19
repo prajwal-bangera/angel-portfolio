@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angel Kapoor | AI & ML Portfolio</title>
+    <link rel="stylesheet" href="global.css">
+    
+    <!-- Google Fonts: Inter (Premium Sans Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lenis for smooth scrolling -->
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.5/dist/lenis.css">
+</head>
+<body>
+    <!-- Animated Neural Network Canvas Background -->
+    <canvas id="neural-canvas"></canvas>
+
+    <!-- Subtle texture overlay for premium feel -->
+    <div class="noise-overlay"></div>
+
+    <main>
+        <!-- Glassmorphism Curved Header -->
+        <header class="glass-header">
+            <a href="#" class="logo" style="text-decoration: none; color: inherit;">
+                <span class="logo-icon">A</span>
+                <span class="logo-text">ANGEL</span>
+            </a>
+            
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+            </nav>
+
+            <button class="menu-btn" aria-label="Menu">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                
+                <!-- Left Content -->
+                <div class="hero-left">
+                    <p class="greeting"><span class="large-letter">H</span>ELLO <span class="large-letter">I</span>'M</p>
+                    <h1 class="name">ANGEL KAPOOR</h1>
+                    
+                    <p class="bio">
+AI & Machine Learning student specializing in AI-powered products, Computer Vision, and Generative AI. Founder of a women’s wellness startup, driven by innovation and technology-led solutions.</p>
+                    <div class="actions">
+                        <a href="https://linkedin.com/in/angelkpoor6" target="_blank" class="btn btn-primary btn-mini">Hire Me</a>
+                        <a href="asset/ANGEL KAPOOR.pdf" target="_blank" class="btn btn-secondary btn-mini">My Resume</a>
+                    </div>
+                </div>
+
+                <!-- Right Side: Glowing Portrait & Orbits -->
+                <div class="hero-right">
+                    <div class="portrait-wrapper">
+
+                        <!-- Portrait Image -->
+                        <div class="portrait-glow"></div>
+                        <div class="portrait">
+                            <!-- Loading image.png from your folder -->
+                            <img src="image copy 2.png" alt="Angel Kapoor">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="bubbles-container" id="bubbles-container"></div>
+            
+            <div class="about-header">
+                <span class="about-subtitle">ABOUT</span>
+                <h2 class="about-name highlight-text">ANGEL KAPOOR</h2>
+            </div>
+
+            <div class="about-content grid-layout">
+                <div class="about-left">
+                    <p class="about-description">
+                        I am a passionate AI & Machine Learning student dedicated to building intelligent, technology-driven solutions. With expertise in Computer Vision and Generative AI, I strive to create products that solve real-world challenges and empower communities.
+                    </p>
+                </div>
+                <div class="about-right">
+                    <div class="about-image-wrapper">
+                        <img src="image copy 2.png" alt="Angel Kapoor" class="about-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="skills-header">
+                <span class="skills-subtitle">EXPERTISE</span>
+                <h2 class="skills-title">SKILLS</h2>
+            </div>
+
+            <div class="skills-container">
+                <!-- Center Timeline Line -->
+                <div class="timeline-line">
+                    <div class="timeline-progress"></div>
+                </div>
+
+                <!-- Skill Card 1 (Left) -->
+                <div class="skill-card left">
+                    <div class="skill-content">
+                        <h3>Machine Learning & AI</h3>
+                        <p>Machine Learning, Deep Learning (Basic), Computer Vision, Generative AI, Prompt Engineering, AI Product Development</p>
+                    </div>
+                </div>
+
+                <!-- Skill Card 2 (Right) -->
+                <div class="skill-card right">
+                    <div class="skill-content">
+                        <h3>Programming and Software</h3>
+                        <p><strong>Languages:</strong> Python, C, SQL, CSS, HTML.<br>
+                        <strong>Libraries:</strong> NumPy, Pandas, OpenCV, Scikit-learn, Matplotlib, TensorFlow (Basic), PyTorch (Basic)</p>
+                    </div>
+                </div>
+
+                <!-- Skill Card 3 (Left) -->
+                <div class="skill-card left">
+                    <div class="skill-content">
+                        <h3>Automation</h3>
+                        <p>Workflow Automation, AI Automation Systems, n8n</p>
+                    </div>
+                </div>
+
+                <!-- Skill Card 4 (Right) -->
+                <div class="skill-card right">
+                    <div class="skill-content">
+                        <h3>Tools</h3>
+                        <p>Git, GitHub, Visual Studio Code, Jupyter Notebook, Google Colab, Anaconda, Canva, Figma, n8n, Postman, Hugging Face, Streamlit, Kaggle, ChatGPT, Google Gemini, Cursor AI, Notion, Claude, Weights & Biases</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="experience-header">
+                <span class="experience-subtitle">JOURNEY</span>
+                <h2 class="experience-title">EXPERIENCE</h2>
+            </div>
+            
+            <div class="experience-container snake-layout">
+                <!-- SVG Snake Canvas -->
+                <div class="snake-svg-container">
+                    <svg id="snake-svg" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="snake-gradient" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#7dd3fc"/>
+                                <stop offset="50%" stop-color="#38bdf8"/>
+                                <stop offset="100%" stop-color="#0ea5e9"/>
+                            </linearGradient>
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                            <!-- Mask to reveal the dashed line -->
+                            <mask id="snake-mask">
+                                <path id="snake-mask-path" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                            </mask>
+                        </defs>
+
+                        <!-- Colorful foreground dashed line -->
+                        <path id="snake-progress-path" stroke="url(#snake-gradient)" stroke-width="4" stroke-dasharray="12 12" stroke-linecap="round" stroke-linejoin="round" fill="none" mask="url(#snake-mask)" filter="url(#glow)" />
+                    </svg>
+                    <!-- Glowing Head -->
+                    <div class="snake-glow-head"></div>
+                </div>
+
+                <!-- Card 1 -->
+                <div class="exp-card snake-card slide-up">
+                    <div class="exp-meta">
+                        <h3>Founder & Product Lead | She & Soul</h3>
+                        <div class="exp-location">Delhi, India</div>
+                        <span class="exp-date">2025 – Present</span>
+                    </div>
+                    <ul class="exp-details">
+                        <li>Founded and leading a women-focused wellness startup focused on health and well-being.</li>
+                        <li>Defined product roadmap, branding strategy, and platform development initiatives.</li>
+                        <li>Managed product planning, user research, and feature prioritization.</li>
+                        <li>Led cross-functional execution while focusing on user-centric product innovation.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="exp-card snake-card slide-up">
+                    <div class="exp-meta">
+                        <h3>AI Product Developer | Independent Projects</h3>
+                        <div class="exp-location">Delhi, India</div>
+                        <span class="exp-date">2024 – Present</span>
+                    </div>
+                    <ul class="exp-details">
+                        <li>Designed and developed AI-powered applications including Sociofy and Caption.AI.</li>
+                        <li>Built Machine Learning and Computer Vision solutions for real-world applications.</li>
+                        <li>Applied Python, Generative AI, and Prompt Engineering to develop intelligent automation tools.</li>
+                        <li>Continuously experimented with emerging AI technologies to build scalable AI products.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="exp-card snake-card slide-up">
+                    <div class="exp-meta">
+                        <h3>AI Research Intern | EllanorAI</h3>
+                        <div class="exp-location">Remote</div>
+                        <span class="exp-date">2026 – Present</span>
+                    </div>
+                    <ul class="exp-details">
+                        <li>Conducting research on Large Language Models (LLMs), Generative AI, Reinforcement Learning, and AI Alignment.</li>
+                        <li>Performing literature reviews, analyzing research papers, and preparing technical documentation for emerging AI methodologies.</li>
+                        <li>Designing and evaluating machine learning experiments, including benchmarking, ablation studies, and model validation.</li>
+                        <li>Implementing and testing reinforcement learning algorithms while improving model performance and reproducibility.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="experience-header slide-up">
+                <span class="experience-subtitle">WORK</span>
+                <h2 class="experience-title">PROJECTS</h2>
+            </div>
+            
+            <div class="projects-slider-wrapper">
+                <div class="projects-grid" id="projects-track">
+                <!-- Project 1 -->
+                <div class="project-card slide-up">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&q=80&w=600&h=400" alt="Driver Safety">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <h3>AI-Driven Driver Safety Monitoring System</h3>
+                            <p class="project-tech">Computer Vision | Python | Machine Learning | OpenCV</p>
+                        </div>
+                        <ul class="exp-details">
+                            <li>Developed an AI-powered driver safety monitoring system for real-time drowsiness and distraction detection.</li>
+                            <li>Implemented face and eye tracking algorithms to monitor driver attention and reduce accident risks.</li>
+                            <li>Built image processing pipelines using Python and OpenCV for continuous facial landmark detection.</li>
+                            <li>Improved real-time inference performance for accurate driver behavior analysis.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="btn github-btn">
+                                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                GitHub
+                            </a>
+                            <a href="#" class="btn live-btn">
+                                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card slide-up" style="transition-delay: 0.1s;">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&q=80&w=600&h=400" alt="Face Detection">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <h3>Face & Emotion Detection System</h3>
+                            <p class="project-tech">Machine Learning | Computer Vision | Python</p>
+                        </div>
+                        <ul class="exp-details">
+                            <li>Designed a real-time facial emotion recognition system using Machine Learning and Computer Vision techniques.</li>
+                            <li>Developed facial detection and emotion classification models capable of identifying multiple emotional states.</li>
+                            <li>Applied image preprocessing and feature extraction techniques to improve prediction accuracy.</li>
+                            <li>Built an interactive application for intelligent human-computer interaction.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="btn github-btn">
+                                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                GitHub
+                            </a>
+                            <a href="#" class="btn live-btn">
+                                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card slide-up" style="transition-delay: 0.2s;">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&q=80&w=600&h=400" alt="Instagram Growth">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <h3>Sociofy – AI-Powered Instagram Growth Platform</h3>
+                            <p class="project-tech">Generative AI | Automation | Product Development</p>
+                        </div>
+                        <ul class="exp-details">
+                            <li>Built an AI-powered Instagram auditing platform that analyzes creator profiles and provides actionable growth insights.</li>
+                            <li>Developed automated content evaluation workflows to improve engagement strategies.</li>
+                            <li>Designed user-centric dashboards for profile analysis and performance tracking.</li>
+                            <li>Leveraged AI-driven recommendations to optimize social media growth.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="btn github-btn">
+                                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                GitHub
+                            </a>
+                            <a href="#" class="btn live-btn">
+                                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card slide-up" style="transition-delay: 0.3s;">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1664575602276-acd073f104c1?auto=format&fit=crop&q=80&w=600&h=400" alt="Generative AI Assistant">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <h3>Caption.AI – Generative AI Content Assistant</h3>
+                            <p class="project-tech">Generative AI | Prompt Engineering | Python</p>
+                        </div>
+                        <ul class="exp-details">
+                            <li>Developed a Generative AI application for automated caption, hashtag, and SEO keyword generation.</li>
+                            <li>Designed optimized prompt engineering workflows for high-quality AI-generated content.</li>
+                            <li>Automated content creation processes to improve productivity for creators and marketers.</li>
+                            <li>Integrated AI-powered text generation techniques for scalable content production.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="btn github-btn">
+                                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                GitHub
+                            </a>
+                            <a href="#" class="btn live-btn">
+                                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            
+            <div class="projects-controls">
+                <button class="slider-btn prev-btn" id="proj-prev" aria-label="Previous">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <button class="slider-btn next-btn" id="proj-next" aria-label="Next">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact-form-section" class="contact-section">
+            <div class="experience-header slide-up">
+                <span class="experience-subtitle">GET IN TOUCH</span>
+                <h2 class="experience-title">CONTACT ME</h2>
+            </div>
+            
+            <div class="contact-container slide-up">
+                <!-- Left: Orbit Illustration -->
+                <div class="orbit-illustration">
+                    <div class="orbit-circle">
+                        <!-- Center Avatar -->
+                        <div class="orbit-center">
+                            <img src="avatar.png" alt="Professional Lady Avatar">
+                        </div>
+                        
+                        <!-- Orbiting Icons as Links -->
+                        <a href="mailto:angelkapoor764@gmail.com" class="orbit-item" style="--angle: 270deg;" aria-label="Email">
+                            <!-- Gmail/M -->
+                            <svg viewBox="0 0 24 24" width="34" height="34" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </a>
+                        <a href="#" class="orbit-item" style="--angle: 342deg;" aria-label="Instagram">
+                            <!-- Instagram -->
+                            <svg viewBox="0 0 24 24" width="34" height="34" stroke="currentColor" stroke-width="1.5" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="https://linkedin.com/in/angelkpoor6" target="_blank" class="orbit-item" style="--angle: 54deg;" aria-label="LinkedIn">
+                            <!-- LinkedIn -->
+                            <svg viewBox="0 0 24 24" width="34" height="34" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="#" class="orbit-item" style="--angle: 126deg;" aria-label="GitHub">
+                            <!-- GitHub -->
+                            <svg viewBox="0 0 24 24" width="34" height="34" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                        <a href="tel:8882509991" class="orbit-item" style="--angle: 198deg;" aria-label="Call">
+                            <!-- Call -->
+                            <svg viewBox="0 0 24 24" width="34" height="34" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Contact Form -->
+                <div class="contact-form-card">
+                    <form>
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Enter your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="example@gmail.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea placeholder="Enter your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            Submit 
+                            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!-- Footer Section -->
+        <footer class="new-footer">
+            <div class="footer-content-wrapper">
+                <div class="footer-logo">
+                    <span>A</span>
+                </div>
+                <h3 class="footer-title">Angel Kapoor | Portfolio.</h3>
+                
+                <div class="footer-socials">
+                    <a href="#" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/angelkpoor6" target="_blank" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="#" aria-label="X">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 4l16 16M4 20L20 4"></path></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" aria-label="Discord">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><circle cx="9" cy="12" r="1"></circle><circle cx="15" cy="12" r="1"></circle><path d="M7.5 16.5c1.5 1 4.5 1 6 0"></path><path d="M5.5 6C7.5 4.5 9 4 12 4s4.5.5 6.5 2c0 0 2 6 2 9 0 3-3 4-3 4l-1-2c2-1 3-3 3-5 0-3-1-5.5-2.5-6.5C14.5 5 12 5 12 5s-2.5 0-5 .5C5.5 6.5 4.5 9 4.5 12c0 2 1 4 3 5l-1 2s-3-1-3-4c0-3 2-9 2-9z"></path></svg>
+                    </a>
+                    <a href="mailto:angelkapoor764@gmail.com" aria-label="Email">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </a>
+                </div>
+                
+                <p class="footer-copyright">© Copyright 2024-2026 Angel Kapoor</p>
+            </div>
+        </footer>
+
+        <!-- Global Watermark -->
+        <div class="watermark">
+            <span>A</span><span>N</span><span>G</span><span>E</span><span>L</span>
+        </div>
+
+        <!-- Floating Fixed Social Links -->
+        <div class="social-links floating-socials">
+            <a href="https://linkedin.com/in/angelkpoor6" target="_blank" class="social-icon" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="tel:8882509991" class="social-icon" aria-label="Call">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </a>
+            <a href="mailto:angelkapoor764@gmail.com" class="social-icon" aria-label="Email">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </a>
+        </div>
+    </main>
+
+    <!-- Lenis JS -->
+    <script src="https://unpkg.com/lenis@1.1.5/dist/lenis.min.js"></script>
+    
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
